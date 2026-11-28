@@ -1,6 +1,6 @@
 # 🎬 Netflix Content Analysis | Python EDA
 
-## 📌 Overview
+## 📌 Overview 
 This project explores Netflix's content catalogue using Python and Exploratory Data Analysis (EDA). It investigates content trends, genres, production countries, runtime, audience certifications, cast and crew characteristics, and ratings to uncover patterns and derive data-driven insights.
 
 The objective is to understand how Netflix's catalogue has evolved and identify insights that could support content strategy and catalogue planning.
