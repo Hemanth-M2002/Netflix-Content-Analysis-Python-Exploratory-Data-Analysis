@@ -1,5 +1,7 @@
 # 🎬 Netflix Content Analysis | Python EDA
 
+[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1IT1H_hhtmMfX9qOLwMu9b7TpcGTTMHpQ?usp=sharing)
+
 ## 📌 Overview 
 This project explores Netflix's content catalogue using Python and Exploratory Data Analysis (EDA). It investigates content trends, genres, production countries, runtime, audience certifications, cast and crew characteristics, and ratings to uncover patterns and derive data-driven insights.
 
@@ -20,7 +22,7 @@ The objective is to understand how Netflix's catalogue has evolved and identify 
 * NumPy
 * Matplotlib
 * Seaborn
-* Google Collab Notebook
+* Google Collab (Notebook Environment)
 
 ## 📂 Dataset
 The project uses two datasets:
@@ -110,26 +112,26 @@ Compare IMDb and TMDB ratings and explore relationships between numerical featur
 
 ## 🚀 How to Run
 
-Follow these steps to run the project locally:
+This project was developed using Google Colab.
 
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/your-username/netflix-content-analysis.git
-cd netflix-content-analysis
+git clone https://github.com/Hemanth-M2002/Netflix-Content-Analysis-Python-Exploratory-Data-Analysis.git
 ```
 
-**2. Install the required libraries**
+**2. Open the notebook**
 
-```bash
-pip install pandas numpy matplotlib seaborn
-```
+Open Netflix_Content_Analysis.ipynb in Google Colab.
 
 **3. Add the datasets**
 
-Place `titles.csv` and `credits.csv` inside the `data/` folder.
+Upload titles.csv and credits.csv into your Colab environment or connect Google Drive.
 
-**4. Launch Google Collab Notebook**
+**4. Install dependencies if required**
+!pip install pandas numpy matplotlib seaborn
+
+**4. Launch Google Colab Notebook**
 
 ```bash
 Google Collab notebook Netflix_Content_Analysis.ipynb
